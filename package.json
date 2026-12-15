@@ -1,0 +1,8 @@
+{
+  "name": "technically-true-late-excuse",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.ts",
+  "license": "MIT",
+  "description": "A one-line technically true excuse for being late, written to /output/entry.txt."
+}
